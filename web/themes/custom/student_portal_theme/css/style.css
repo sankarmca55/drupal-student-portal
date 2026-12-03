@@ -609,3 +609,23 @@ h3 {
 .field--name-field-student-photo .field__label {
   display: none;
 }
+
+/* View Profile Button */
+
+.view-profile-button {
+  display: block;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.view-profile-button:hover {
+  background-color: #17365d;
+  color: #ffffff !important;
+}
