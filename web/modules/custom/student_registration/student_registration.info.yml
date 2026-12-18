@@ -1,0 +1,5 @@
+name: Student Registration
+type: module
+description: 'Custom module for student registration.'
+package: Custom
+core_version_requirement: ^11
