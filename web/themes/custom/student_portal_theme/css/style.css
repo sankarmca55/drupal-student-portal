@@ -629,3 +629,158 @@ h3 {
   background-color: #17365d;
   color: #ffffff !important;
 }
+
+/* =========================================
+   CONTACT US PAGE DESIGN
+========================================= */
+
+.contact-page {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Contact heading */
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-heading h1 {
+  color: #17365d;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Form labels */
+
+.contact-form-wrapper label {
+  display: block;
+  color: #17365d;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Form inputs */
+
+.contact-form-wrapper input[type="text"],
+.contact-form-wrapper input[type="email"],
+.contact-form-wrapper textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  box-sizing: border-box;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+/* Input focus */
+
+.contact-form-wrapper input:focus,
+.contact-form-wrapper textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* Message box */
+
+.contact-form-wrapper textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Send message button */
+
+.contact-form-wrapper input[type="submit"] {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form-wrapper input[type="submit"]:hover {
+  background: #17365d;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+  .contact-page {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+
+  .contact-heading h1 {
+    font-size: 25px;
+  }
+}
+
+/* =========================================
+   DRUPAL CONTACT FORM - FIELD DESIGN
+========================================= */
+
+.contact-form-wrapper .form-item {
+  margin-bottom: 22px;
+}
+
+.contact-form-wrapper .form-item__label {
+  display: block;
+  margin-bottom: 8px;
+  color: #17365d;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.contact-form-wrapper input.form-element,
+.contact-form-wrapper textarea.form-element {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 45px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #ffffff;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.contact-form-wrapper textarea.form-element {
+  min-height: 140px;
+}
+
+.contact-form-wrapper input.form-element:focus,
+.contact-form-wrapper textarea.form-element:focus {
+  border-color: #2563eb;
+  outline: 2px solid rgba(37, 99, 235, 0.15);
+}
+
+.contact-form-wrapper input[type="submit"] {
+  padding: 12px 28px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form-wrapper input[type="submit"]:hover {
+  background: #17365d;
+}
