@@ -6,3 +6,12 @@ student_registration.form:
     _title: 'Student Registration'
   requirements:
     _permission: 'access content'
+
+
+student_registration.list:
+  path: '/student-list'
+  defaults:
+    _controller: '\Drupal\student_registration\Controller\StudentListController::studentList'
+    _title: 'Student List'
+  requirements:
+    _permission: 'access content'

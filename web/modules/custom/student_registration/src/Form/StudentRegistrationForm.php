@@ -3,6 +3,7 @@ namespace Drupal\student_registration\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\node\Entity\Node;
 
 class StudentRegistrationForm extends FormBase {
 
@@ -42,6 +43,11 @@ class StudentRegistrationForm extends FormBase {
       ],
       '#required' => TRUE,
       '#empty_option' => $this->t('- Select Course -'),
+    ];
+    $form['student_class'] = [
+      '#type' => 'textfield',
+      '#title' => $this->t('Student Class'),
+      '#required' => TRUE,
     ];
 
     $form['submit'] = [
@@ -95,21 +101,52 @@ class StudentRegistrationForm extends FormBase {
         $this->t('Please select a course.')
     );
     }
-  }
+    $class = $form_state->getValue('student_class');
 
+    if (empty(trim($class))) {
+      $form_state->setErrorByName(
+        'student_class',
+        $this->t('Please enter the student class.')
+      );
+    }
+  }
+  
 public function submitForm(array &$form, FormStateInterface $form_state) {
 
+  // Get submitted form values.
   $name = $form_state->getValue('student_name');
   $email = $form_state->getValue('email');
   $age = $form_state->getValue('age');
+  $class = $form_state->getValue('student_class');
   $course = $form_state->getValue('course');
 
+  // Convert course machine value to display label.
+  $course_options = [
+    'php' => 'PHP',
+    'drupal' => 'Drupal',
+    'uiux' => 'UI/UX Design',
+  ];
+
+  $course_label = $course_options[$course];
+
+  // Create a new Student node.
+  $student = Node::create([
+    'type' => 'student',
+    'title' => $name,
+    'field_student_email' => $email,
+    'field_student_age' => $age,
+    'field_class' => $class,
+    'field_course' => $course_label,
+    'status' => 1,
+  ]);
+
+  // Save student permanently.
+  $student->save();
+
+  // Display success message.
   $this->messenger()->addStatus(
-    $this->t('Student @name registered successfully. Email: @email, Age: @age, Course: @course.', [
+    $this->t('Student @name registered successfully!', [
       '@name' => $name,
-      '@email' => $email,
-      '@age' => $age,
-      '@course' => $course,
     ])
   );
 
