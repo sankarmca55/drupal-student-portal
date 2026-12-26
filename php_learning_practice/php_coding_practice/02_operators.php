@@ -21,5 +21,5 @@ $h = 5;
 echo "The value of g is " .($g % $h). PHP_EOL;
 
 $number = 29;
-$number %= 6;
+$number %= 3;
 echo "add number" . $number;

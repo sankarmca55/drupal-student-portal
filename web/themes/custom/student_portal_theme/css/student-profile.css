@@ -1,0 +1,188 @@
+/* Student Profile Information Cards */
+/* Main Header Layout */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #243247;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* Navigation Menu */
+
+.site-header nav {
+  margin-left: auto;
+}
+
+.site-header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+.student-profile-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.profile-info-card {
+  background: #ffffff;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.profile-info-card h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #243247;
+  border-bottom: 2px solid #6c63ff;
+  padding-bottom: 12px;
+}
+.breadcrumb__content{
+    margin-top: 20px;
+}
+@media (max-width: 900px) {
+  .student-profile-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .student-profile-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Student Profile Banner Fix */
+
+.student-profile-banner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.student-profile-photo {
+  flex: 0 0 120px;
+  width: 120px;
+}
+
+.student-profile-photo .field,
+.student-profile-photo .field__item {
+  margin: 0;
+}
+
+.student-profile-photo img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.student-profile-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-profile-heading h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+}
+
+.student-profile-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.student-profile-meta .field {
+  margin: 0;
+}
+
+.student-status {
+  display: inline-block;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .student-profile-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+}
+
+
+/* Student ID */
+
+.student-id {
+  margin-top: 12px;
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Student Profile Actions */
+
+.student-profile-actions {
+  margin-left: auto;
+  align-self: center;
+}
+
+.edit-profile-button {
+  display: inline-block;
+  background: #6c63ff;
+  color: #ffffff !important;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.edit-profile-button:hover {
+  background: #5148d8;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .student-profile-actions {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+}

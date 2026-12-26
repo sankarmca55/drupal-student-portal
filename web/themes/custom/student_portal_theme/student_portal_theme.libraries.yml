@@ -3,3 +3,8 @@ global-styling:
   css:
     theme:
       css/style.css: {}
+
+student-profile:
+  css:
+    theme:
+      css/student-profile.css: {}

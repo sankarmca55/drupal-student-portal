@@ -1,0 +1,54 @@
+{{ attach_library('student_portal_theme/student-profile') }}
+
+
+<article{{ attributes.addClass('student-profile-page') }}>
+
+<div class="student-profile-banner">
+
+  <div class="student-profile-photo">
+    {{ content.field_student_photo }}
+  </div>
+
+  <div class="student-profile-heading">
+
+    <h1>{{ label }}</h1>
+
+    <div class="student-profile-meta">
+      {{ content.field_student_email }}
+      <span class="student-status">Active</span>
+    </div>
+
+    <p class="student-id">
+      Student ID: {{ node.id }}
+    </p>
+
+  </div>
+
+<div class="student-profile-actions">
+  {{ content.links }}
+</div>
+
+</div>
+
+<div class="student-profile-details">
+
+  <div class="profile-info-card">
+    <h2>Personal Information</h2>
+    {{ content.field_student_age }}
+    {{ content.field_city }}
+  </div>
+
+  <div class="profile-info-card">
+    <h2>Academic Information</h2>
+    {{ content.field_class }}
+    {{ content.field_course }}
+  </div>
+
+  <div class="profile-info-card">
+    <h2>Contact Information</h2>
+    {{ content.field_student_email }}
+  </div>
+
+</div>
+
+</article>
